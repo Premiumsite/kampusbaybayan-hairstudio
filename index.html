@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kampüs Bay & Bayan Kuaför | Esenyurt Kuaför</title>
+  <meta name="description" content="Kampüs Bay & Bayan Kuaför Esenyurt İstanbul’da kadın ve erkek kuaför hizmetleri saç kesim boya ombre keratin bakım sakal tasarım ve profesyonel bakım hizmetleri" />
+  <meta name="theme-color" content="#09070b" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+    :root{
+      --bg:#09070b;
+      --bg2:#120b12;
+      --gold:#d8b36a;
+      --rose:#ff5f9f;
+      --wine:#7c123c;
+      --cream:#fff6e4;
+      --muted:rgba(255,246,228,.68);
+      --line:rgba(255,255,255,.13);
+      --glass:rgba(255,255,255,.075);
+      --shadow:0 26px 90px rgba(0,0,0,.45);
+      --r:28px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter,system-ui,sans-serif;
+      background:var(--bg);
+      color:var(--cream);
+      overflow-x:hidden;
+    }
+
+    body:before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:-4;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255,95,159,.28), transparent 34%),
+        radial-gradient(circle at 82% 12%, rgba(216,179,106,.22), transparent 30%),
+        radial-gradient(circle at 70% 82%, rgba(124,18,60,.24), transparent 32%),
+        linear-gradient(135deg,#070509,#140d12 48%,#050407);
+    }
+
+    .aurora{
+      position:fixed;
+      inset:-25%;
+      z-index:-3;
+      pointer-events:none;
+      background:
+        conic-gradient(from 90deg, transparent, rgba(255,95,159,.18), transparent, rgba(216,179,106,.16), transparent);
+      filter:blur(58px);
+      opacity:.75;
+      animation:auroraSpin 18s linear infinite;
+    }
+    @keyframes auroraSpin{to{transform:rotate(360deg)}}
+
+    .grain{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:-2;
+      opacity:.14;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+    }
+
+    .light-line{
+      position:fixed;
+      top:-30%;
+      left:50%;
+      width:1px;
+      height:160%;
+      z-index:-1;
+      background:linear-gradient(transparent,rgba(255,255,255,.28),transparent);
+      box-shadow:0 0 70px rgba(255,95,159,.65);
+      transform:rotate(26deg);
+      animation:lineMove 7s ease-in-out infinite alternate;
+      opacity:.6;
+    }
+    @keyframes lineMove{from{translate:-42vw 0}to{translate:42vw 0}}
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    section{position:relative;padding:105px 6vw}
+    .wrap{max-width:1240px;margin:auto}
+
+    .nav{
+      position:fixed;
+      top:18px;
+      left:50%;
+      transform:translateX(-50%);
+      width:min(1120px,92vw);
+      z-index:50;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:14px 16px;
+      border:1px solid rgba(255,255,255,.14);
+      border-radius:999px;
+      background:rgba(8,6,10,.54);
+      backdrop-filter:blur(22px);
+      box-shadow:0 18px 60px rgba(0,0,0,.36);
+      transition:.45s ease;
+    }
+    .nav.hide{transform:translate(-50%,-115px)}
+    .brand{font-weight:800;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
+    .brand span{color:var(--gold)}
+    .links{display:flex;align-items:center;gap:22px;font-size:13px;color:var(--muted)}
+    .links a{transition:.3s ease}
+    .links a:hover{color:white}
+    .nav-cta{padding:11px 16px;border-radius:999px;background:linear-gradient(135deg,var(--rose),var(--gold));font-size:13px;font-weight:800;color:#17070e;box-shadow:0 0 28px rgba(255,95,159,.35)}
+
+    .hero{
+      min-height:100vh;
+      display:grid;
+      place-items:center;
+      padding-top:125px;
+      overflow:hidden;
+    }
+    .hero-grid{
+      width:min(1240px,88vw);
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      align-items:center;
+      gap:58px;
+    }
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      color:var(--gold);
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+      margin-bottom:22px;
+    }
+    .eyebrow:before{content:"";width:44px;height:1px;background:var(--gold);box-shadow:0 0 22px var(--gold)}
+    h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:clamp(54px,8vw,118px);
+      line-height:.84;
+      letter-spacing:-.055em;
+      font-weight:700;
+      max-width:850px;
+    }
+    .shine{
+      background:linear-gradient(100deg,#fff4dc 0%,#d8b36a 25%,#ff5f9f 48%,#fff 58%,#d8b36a 78%,#fff4dc 100%);
+      background-size:220% auto;
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      animation:shine 5s ease-in-out infinite;
+      filter:drop-shadow(0 0 32px rgba(255,95,159,.22));
+    }
+    @keyframes shine{50%{background-position:100% center}}
+    .lead{
+      margin-top:26px;
+      max-width:610px;
+      color:var(--muted);
+      line-height:1.78;
+      font-size:17px;
+    }
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+    .btn{
+      position:relative;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:52px;
+      padding:0 22px;
+      border-radius:999px;
+      font-weight:800;
+      font-size:14px;
+      border:1px solid rgba(255,255,255,.16);
+      background:rgba(255,255,255,.07);
+      overflow:hidden;
+      box-shadow:0 20px 50px rgba(0,0,0,.26);
+      transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+    }
+    .btn:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);
+      transform:translateX(-120%);
+      transition:.7s ease;
+    }
+    .btn:hover{transform:translateY(-4px);border-color:rgba(216,179,106,.55);box-shadow:0 25px 65px rgba(255,95,159,.2)}
+    .btn:hover:before{transform:translateX(120%)}
+    .btn.primary{background:linear-gradient(135deg,var(--rose),var(--gold));color:#18080d;border:0}
+    .btn svg{width:18px;height:18px;z-index:1}
+    .btn span{z-index:1}
+
+    .hero-card{
+      position:relative;
+      min-height:610px;
+      border-radius:44px;
+      padding:20px;
+      border:1px solid rgba(255,255,255,.14);
+      background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.04));
+      box-shadow:var(--shadow);
+      transform-style:preserve-3d;
+      animation:floatCard 6s ease-in-out infinite;
+      overflow:hidden;
+    }
+    @keyframes floatCard{50%{transform:translateY(-12px) rotateX(1.5deg) rotateY(-1.5deg)}}
+    .hero-card:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:radial-gradient(circle at 22% 12%,rgba(255,95,159,.42),transparent 30%),radial-gradient(circle at 90% 35%,rgba(216,179,106,.28),transparent 34%);
+      filter:blur(14px);
+      opacity:.8;
+    }
+    .photo-frame{
+      position:relative;
+      height:100%;
+      min-height:570px;
+      border-radius:34px;
+      overflow:hidden;
+      background:
+        linear-gradient(135deg,rgba(255,95,159,.28),transparent 45%),
+        linear-gradient(45deg,#1a1015,#050407);
+      border:1px solid rgba(255,255,255,.13);
+    }
+    .photo-frame:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(180deg,transparent 38%,rgba(0,0,0,.64)),
+        radial-gradient(circle at 50% 18%,rgba(255,255,255,.14),transparent 26%);
+    }
+    .scissor{
+      position:absolute;
+      inset:0;
+      display:grid;
+      place-items:center;
+      font-family:'Cormorant Garamond',serif;
+      font-size:190px;
+      color:rgba(255,255,255,.08);
+      text-shadow:0 0 60px rgba(255,95,159,.45);
+      transform:rotate(-14deg);
+    }
+    .photo-copy{
+      position:absolute;
+      left:28px;
+      right:28px;
+      bottom:28px;
+      z-index:3;
+    }
+    .rating{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(216,179,106,.35);border-radius:999px;padding:10px 14px;background:rgba(0,0,0,.36);backdrop-filter:blur(14px);font-weight:800;color:var(--gold);margin-bottom:16px}
+    .photo-copy h2{font-family:'Cormorant Garamond',serif;font-size:46px;line-height:.95;letter-spacing:-.035em;margin-bottom:12px}
+    .photo-copy p{color:var(--muted);line-height:1.65;font-size:14px}
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      margin-top:34px;
+      max-width:620px;
+    }
+    .stat{padding:18px;border:1px solid var(--line);background:rgba(255,255,255,.055);border-radius:24px;backdrop-filter:blur(12px)}
+    .stat b{display:block;font-size:22px;color:var(--gold)}
+    .stat small{color:var(--muted);font-size:12px}
+
+    .section-head{display:flex;justify-content:space-between;gap:28px;align-items:end;margin-bottom:42px}
+    .section-head h3{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,76px);line-height:.9;letter-spacing:-.045em;max-width:680px}
+    .section-head p{max-width:420px;color:var(--muted);line-height:1.75}
+
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .service{
+      position:relative;
+      min-height:220px;
+      padding:26px;
+      border-radius:var(--r);
+      background:linear-gradient(180deg,rgba(255,255,255,.095),rgba(255,255,255,.035));
+      border:1px solid var(--line);
+      overflow:hidden;
+      transition:.42s cubic-bezier(.2,.8,.2,1);
+    }
+    .service:before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,95,159,.24),transparent 34%);
+      opacity:0;
+      transition:.3s ease;
+    }
+    .service:hover{transform:translateY(-10px) scale(1.015);border-color:rgba(216,179,106,.5);box-shadow:0 28px 70px rgba(255,95,159,.13)}
+    .service:hover:before{opacity:1}
+    .num{font-family:'Cormorant Garamond',serif;font-size:36px;color:var(--gold);opacity:.9}
+    .service h4{position:relative;font-size:19px;margin:18px 0 10px;letter-spacing:-.02em}
+    .service p{position:relative;color:var(--muted);line-height:1.65;font-size:14px}
+
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(216,179,106,.65),rgba(255,95,159,.55),transparent);box-shadow:0 0 34px rgba(255,95,159,.35);margin:8px 6vw}
+
+    .media-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .shot{
+      position:relative;
+      min-height:230px;
+      border-radius:26px;
+      overflow:hidden;
+      border:1px solid var(--line);
+      background:linear-gradient(135deg,rgba(255,95,159,.18),rgba(216,179,106,.1)),#140c12;
+      box-shadow:0 24px 70px rgba(0,0,0,.28);
+    }
+    .shot.big{grid-column:span 2;min-height:474px}
+    .shot img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:.6s ease}
+    .shot:hover img{transform:scale(1.06);opacity:1}
+    .shot:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.52));pointer-events:none}
+    .shot span{position:absolute;left:18px;bottom:16px;z-index:2;font-weight:800;font-size:13px;color:var(--cream)}
+
+    .hours-contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .panel{padding:30px;border-radius:var(--r);background:rgba(255,255,255,.07);border:1px solid var(--line);box-shadow:var(--shadow)}
+    .panel h4{font-family:'Cormorant Garamond',serif;font-size:36px;margin-bottom:18px;color:var(--gold)}
+    .hours{display:grid;gap:10px}
+    .hour{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid rgba(255,255,255,.08);padding:10px 0;color:var(--muted);font-size:14px}
+    .hour b{color:white;font-weight:700}
+    .contact-lines{display:grid;gap:13px;color:var(--muted);line-height:1.65}
+    .contact-lines b{color:white}
+    iframe{width:100%;height:360px;border:0;border-radius:28px;filter:grayscale(.22) contrast(1.05)}
+
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .review{padding:26px;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.035));border:1px solid var(--line)}
+    .review .stars{color:var(--gold);letter-spacing:.12em;margin-bottom:14px}
+    .review p{color:var(--muted);line-height:1.75;font-size:14px}
+    .review b{display:block;margin-top:16px}
+
+    .final-cta{text-align:center;padding:110px 6vw 125px}
+    .final-cta h3{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,7vw,92px);line-height:.9;letter-spacing:-.05em;margin-bottom:22px}
+    .final-cta p{max-width:660px;margin:0 auto 30px;color:var(--muted);line-height:1.8}
+
+    .float-actions{position:fixed;right:18px;bottom:18px;z-index:55;display:grid;gap:10px}
+    .float-actions a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.17);backdrop-filter:blur(18px);box-shadow:0 18px 50px rgba(0,0,0,.38);transition:.25s ease}
+    .float-actions a:hover{transform:translateY(-4px);background:linear-gradient(135deg,var(--rose),var(--gold));color:#16070c}
+    .float-actions svg{width:23px;height:23px}
+
+    footer{padding:34px 6vw;border-top:1px solid rgba(255,255,255,.09);color:rgba(255,246,228,.58);font-size:13px}
+    footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+    .reveal{opacity:0;transform:translateY(28px);transition:1s cubic-bezier(.2,.8,.2,1)}
+    .reveal.on{opacity:1;transform:none}
+
+    @media(max-width:980px){
+      .links{display:none}
+      .hero-grid,.media-grid,.hours-contact{grid-template-columns:1fr}
+      .hero-card{min-height:520px}
+      .photo-frame{min-height:500px}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .reviews{grid-template-columns:1fr}
+      .section-head{display:block}
+      .section-head p{margin-top:16px}
+    }
+    @media(max-width:640px){
+      section{padding:82px 5vw}
+      .hero{padding-top:100px}
+      .hero-grid{width:90vw;gap:34px}
+      h1{font-size:55px;line-height:.9}
+      .lead{font-size:15px}
+      .stats{grid-template-columns:1fr}
+      .services,.gallery{grid-template-columns:1fr}
+      .shot.big{grid-column:auto;min-height:300px}
+      .shot{min-height:270px}
+      .hero-card{min-height:430px;border-radius:34px;padding:14px;animation:none}
+      .photo-frame{min-height:400px;border-radius:26px}
+      .scissor{font-size:130px}
+      .photo-copy h2{font-size:34px}
+      .nav{top:12px;width:94vw}
+      .brand{font-size:11px}
+      .nav-cta{font-size:12px;padding:10px 13px}
+      .float-actions{right:13px;bottom:13px}
+      .float-actions a{width:52px;height:52px}
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora"></div>
+  <div class="grain"></div>
+  <div class="light-line"></div>
+
+  <nav class="nav" id="nav">
+    <a class="brand" href="#home">Kampüs <span>Kuaför</span></a>
+    <div class="links">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#yorumlar">Yorumlar</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/905416640399?text=Merhaba%20Kamp%C3%BCs%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank">Randevu Al</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow reveal">Esenyurt İstanbul  4 9 puan</div>
+          <h1 class="reveal"><span class="shine">Kampüs Bay & Bayan Kuaför</span></h1>
+          <p class="lead reveal">Saç kesiminden renklendirmeye sakal tasarımdan profesyonel bakıma kadar kadın ve erkek kuaför hizmetlerini modern güçlü ve özenli bir salonda sunuyoruz</p>
+          <div class="hero-actions reveal">
+            <a class="btn primary" href="https://wa.me/905416640399?text=Merhaba%20Kamp%C3%BCs%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank"><svg viewBox="0 0 24 24" fill="none"><path d="M20 11.5a8.3 8.3 0 0 1-12.2 7.3L4 20l1.3-3.6A8.3 8.3 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.8"/><path d="M9 8.8c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.4.5c.7 1.2 1.6 2 2.9 2.6l.6-.7c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.6v.4c0 .5-.4 1-1 1.1-3.2.2-7.3-3.4-7.7-6.3 0-.4 0-.7.2-.9Z" fill="currentColor"/></svg><span>WhatsApp Randevu</span></a>
+            <a class="btn" href="tel:+905416640399"><svg viewBox="0 0 24 24" fill="none"><path d="M6.7 3.8 9 3.3c.6-.1 1.2.2 1.4.8l1 2.4c.2.5.1 1-.3 1.4L9.9 9.1a11.5 11.5 0 0 0 5 5l1.2-1.2c.4-.4.9-.5 1.4-.3l2.4 1c.6.2.9.8.8 1.4l-.5 2.3c-.1.7-.7 1.2-1.4 1.2C10.5 18.5 4 12 4 3.7c0-.7.5-1.3 1.2-1.4Z" stroke="currentColor" stroke-width="1.8"/></svg><span>Hemen Ara</span></a>
+            <a class="btn" href="https://www.instagram.com/bay_bayan_kampuskuafor/reels/" target="_blank"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" stroke="currentColor" stroke-width="1.8"/><path d="M17.3 6.9h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span>Instagram</span></a>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><b>4 9</b><small>Google puanı</small></div>
+            <div class="stat"><b>7 gün</b><small>hizmet veren salon</small></div>
+            <div class="stat"><b>23 00</b><small>perşembe geç kapanış</small></div>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="photo-frame">
+            <div class="scissor">✂</div>
+            <div class="photo-copy">
+              <div class="rating">★ ★ ★ ★ ★  4 9</div>
+              <h2>Esenyurt’ta güçlü ve özenli kuaför deneyimi</h2>
+              <p>İstiklal Cumhuriyet Caddesi üzerinde kadın ve erkek kuaför hizmetleri için hızlı ulaşılabilir modern salon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="hizmetler">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h3>Bay ve bayan için ayrı ayrı profesyonel hizmetler</h3>
+          <p>Salon içeriği karışmasın diye hizmetleri kadın kuaförü erkek kuaförü ve bakım başlıklarıyla düzenledim</p>
+        </div>
+        <div class="services">
+          <article class="service reveal"><div class="num">01</div><h4>Kadın saç kesimi</h4><p>Yüz hattına uygun modern kesim katlı model fön ve şekillendirme</p></article>
+          <article class="service reveal"><div class="num">02</div><h4>Saç boyama</h4><p>Dip boya komple boya ton yenileme parlak renk ve doğal geçiş uygulamaları</p></article>
+          <article class="service reveal"><div class="num">03</div><h4>Ombre sombre</h4><p>Yumuşak geçişli premium renklendirme ve doğal ışıltı görünümü</p></article>
+          <article class="service reveal"><div class="num">04</div><h4>Keratin bakım</h4><p>Yıpranmış saçlara pürüzsüzlük parlaklık ve daha kolay şekil alma desteği</p></article>
+          <article class="service reveal"><div class="num">05</div><h4>Erkek saç kesimi</h4><p>Modern fade klasik kesim makas kesim ve kişiye özel stil düzenleme</p></article>
+          <article class="service reveal"><div class="num">06</div><h4>Sakal tasarım</h4><p>Yüz yapısına göre sakal çizgisi ense düzeltme ve bakımlı görünüm</p></article>
+          <article class="service reveal"><div class="num">07</div><h4>Fön maşa dalga</h4><p>Günlük kullanım özel gün ve davetler için profesyonel saç şekillendirme</p></article>
+          <article class="service reveal"><div class="num">08</div><h4>Saç bakım uygulamaları</h4><p>Nem parlaklık onarım ve saç sağlığını destekleyen bakım seçenekleri</p></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="galeri">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h3>Galeri</h3>
+          <p>6 tane jpeg fotoğrafı html dosyasının yanına 1.jpeg 2.jpeg 3.jpeg 4.jpeg 5.jpeg 6.jpeg diye koy çalışır</p>
+        </div>
+        <div class="gallery">
+          <div class="shot big reveal"><img src="1.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 1"><span>Salon çalışmaları</span></div>
+          <div class="shot reveal"><img src="2.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 2"><span>Saç tasarım</span></div>
+          <div class="shot reveal"><img src="3.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 3"><span>Renklendirme</span></div>
+          <div class="shot reveal"><img src="4.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 4"><span>Bakım</span></div>
+          <div class="shot reveal"><img src="5.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 5"><span>Kuaför deneyimi</span></div>
+          <div class="shot reveal"><img src="6.jpeg" onerror="this.style.display='none'" alt="Kampüs Kuaför galeri fotoğrafı 6"><span>Profesyonel sonuç</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="yorumlar">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h3>Güven veren salon hissi</h3>
+          <p>4 9 puanlı işletme algısını üstte ve yorum alanında güçlü gösteren premium güven bölümü</p>
+        </div>
+        <div class="reviews">
+          <div class="review reveal"><div class="stars">★★★★★</div><p>Saç kesimi ve bakım süreci temiz hızlı ve özenli ilerliyor salonun enerjisi çok iyi</p><b>Google yorumu hissi</b></div>
+          <div class="review reveal"><div class="stars">★★★★★</div><p>Randevu almak kolay konum merkezi ekip ilgili sonuçlar profesyonel görünüyor</p><b>Müşteri deneyimi</b></div>
+          <div class="review reveal"><div class="stars">★★★★★</div><p>Bay ve bayan hizmetlerinin aynı salonda düzenli sunulması büyük avantaj</p><b>Salon değerlendirmesi</b></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="iletisim">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h3>Randevu ve iletişim</h3>
+          <p>WhatsApp telefon Instagram ve konum tek ekranda net şekilde müşteri aksiyona yönlenir</p>
+        </div>
+        <div class="hours-contact">
+          <div class="panel reveal">
+            <h4>Çalışma saatleri</h4>
+            <div class="hours">
+              <div class="hour"><b>Cuma</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Cumartesi</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Pazar</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Pazartesi</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Salı</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Çarşamba</b><span>09 00 22 00</span></div>
+              <div class="hour"><b>Perşembe</b><span>09 00 23 00</span></div>
+            </div>
+          </div>
+          <div class="panel reveal">
+            <h4>İletişim</h4>
+            <div class="contact-lines">
+              <p><b>Telefon</b><br><a href="tel:+905416640399">0541 664 03 99</a></p>
+              <p><b>Adres</b><br>İstiklal Cumhuriyet Cd No 12 34000 Esenyurt İstanbul</p>
+              <p><b>Instagram</b><br><a href="https://www.instagram.com/bay_bayan_kampuskuafor/reels/" target="_blank">bay_bayan_kampuskuafor</a></p>
+              <div class="hero-actions" style="margin-top:18px">
+                <a class="btn primary" href="https://wa.me/905416640399?text=Merhaba%20Kamp%C3%BCs%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank"><span>WhatsApp</span></a>
+                <a class="btn" href="tel:+905416640399"><span>Ara</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="height:18px"></div>
+        <div class="panel reveal">
+          <iframe loading="lazy" src="https://www.google.com/maps?q=%C4%B0stiklal%2C%20Cumhuriyet%20Cd%20No%3A12%2C%2034000%20Esenyurt%2F%C4%B0stanbul&output=embed" title="Kampüs Bay Bayan Kuaför konum"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <h3 class="reveal"><span class="shine">Yeni stil için şimdi randevu al</span></h3>
+      <p class="reveal">Kampüs Bay & Bayan Kuaför Esenyurt’ta saç sakal bakım ve profesyonel kuaför hizmetleri için hemen WhatsApp üzerinden yazabilirsiniz</p>
+      <div class="hero-actions reveal" style="justify-content:center">
+        <a class="btn primary" href="https://wa.me/905416640399?text=Merhaba%20Kamp%C3%BCs%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank"><span>Randevu Al</span></a>
+        <a class="btn" href="tel:+905416640399"><span>Hemen Ara</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="float-actions">
+    <a href="https://wa.me/905416640399?text=Merhaba%20Kamp%C3%BCs%20Kuaf%C3%B6r%20randevu%20almak%20istiyorum" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M20 11.5a8.3 8.3 0 0 1-12.2 7.3L4 20l1.3-3.6A8.3 8.3 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.8"/><path d="M9 8.8c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.4.5c.7 1.2 1.6 2 2.9 2.6l.6-.7c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.6v.4c0 .5-.4 1-1 1.1-3.2.2-7.3-3.4-7.7-6.3 0-.4 0-.7.2-.9Z" fill="currentColor"/></svg></a>
+    <a href="tel:+905416640399" aria-label="Telefon"><svg viewBox="0 0 24 24" fill="none"><path d="M6.7 3.8 9 3.3c.6-.1 1.2.2 1.4.8l1 2.4c.2.5.1 1-.3 1.4L9.9 9.1a11.5 11.5 0 0 0 5 5l1.2-1.2c.4-.4.9-.5 1.4-.3l2.4 1c.6.2.9.8.8 1.4l-.5 2.3c-.1.7-.7 1.2-1.4 1.2C10.5 18.5 4 12 4 3.7c0-.7.5-1.3 1.2-1.4Z" stroke="currentColor" stroke-width="1.8"/></svg></a>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Kampüs Bay & Bayan Kuaför</span>
+      <span>Powered by Penumbra Digital Studio</span>
+    </div>
+  </footer>
+
+  <script>
+    const nav=document.getElementById('nav');
+    let last=0;
+    window.addEventListener('scroll',()=>{
+      const y=window.scrollY;
+      nav.classList.toggle('hide',y>last&&y>120);
+      last=y;
+    },{passive:true});
+
+    const io=new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    document.querySelectorAll('.service').forEach(card=>{
+      card.addEventListener('pointermove',e=>{
+        const r=card.getBoundingClientRect();
+        card.style.setProperty('--mx',`${e.clientX-r.left}px`);
+        card.style.setProperty('--my',`${e.clientY-r.top}px`);
+      });
+    });
+
+    document.querySelectorAll('.btn').forEach(btn=>{
+      btn.addEventListener('pointermove',e=>{
+        const r=btn.getBoundingClientRect();
+        const x=e.clientX-r.left-r.width/2;
+        const y=e.clientY-r.top-r.height/2;
+        btn.style.transform=`translate(${x*.06}px,${y*.12-3}px)`;
+      });
+      btn.addEventListener('pointerleave',()=>btn.style.transform='');
+    });
+  </script>
+</body>
+</html>
